@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CiudadSegura | Inicio</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        
+        <div class="header-top">
+            <div class="logo-container">
+                <img src="assets/icons/logo.png" alt="Logo CiudadSegura" class="logo-img">
+                <div class="logo-text-group">
+                    <span class="logo-text">CiudadSegura</span>
+                    <span class="logo-subtext">Sistema Integrado de Vigilancia</span>
+                </div>
+            </div>
+            <a href="login.html" class="top-login-btn">Cerrar Sesión</a>
+             <button id="abrir" class="abrir-menu" aria-label="Abrir menú">
+                &#9776; 
+            </button>
+        </div>
+
+        <div class="header-bottom">
+            <nav class="nav" id="nav">
+                <button class="cerrar-menu" id="cerrar" aria-label="Cerrar menú">
+                    &#10005;
+                </button>
+
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    
+                    <li class="dropdown-item">
+                        <a href="#">Servicios &#9662;</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Monitoreo 24/7</a></li>
+                            <li><a href="#">Patrullaje</a></li>
+                            <li><a href="#">Emergencias</a></li>
+                            <li><a href="#">Análisis de Riesgo</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Tecnología</a></li>
+                    <li><a href="#">Reportes</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Seguridad Ciudadana</h1>
+                <p>Monitoreo inteligente 24/7 para tu tranquilidad.</p>
+            </div>
+        </section>
+
+        <section class="cards-section">
+            <div class="card">
+                <img src="assets/images/camara1.jpg" alt="Monitoreo" class="card-img">
+                <div class="card-body">
+                    <h3>Monitoreo Inteligente</h3>
+                    <p>Sistema de vigilancia con inteligencia artificial que detecta anomalías en tiempo real.</p>
+                </div>
+            </div>
+
+            <div class="card card-blue">
+                <div class="video-preview">
+                    <div class="play-btn-css">&#9658;</div> 
+                    <span>Ver Video Demo</span>
+                </div>
+                <div class="card-body">
+                    <h3>Centro de Control</h3>
+                    <p>Nuestro centro de operaciones funciona 24/7 coordinando todas las actividades.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assets/images/camara2.jpg" alt="Cobertura" class="card-img">
+                <div class="card-body">
+                    <h3>Cobertura Total</h3>
+                    <p>Red de cámaras de alta definición distribuidas estratégicamente.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-text">
+            <p>© 2025 - Todos los derechos reservados | Sistema de Seguridad Ciudadana</p>
+        </div>
+        <div class="footer-icons">
+            <a href="#"><img src="assets/icons/fb.png" alt="Facebook" class="footer-icon-img"></a>
+            <a href="#"><img src="assets/icons/tw.png" alt="X (Twitter)" class="footer-icon-img"></a>
+            <a href="#"><img src="assets/icons/ig.png" alt="Instagram" class="footer-icon-img"></a>
+            <a href="#"><img src="assets/icons/li.png" alt="LinkedIn" class="footer-icon-img"></a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
